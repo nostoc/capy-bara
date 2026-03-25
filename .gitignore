@@ -41,3 +41,7 @@ app-example
 # generated native folders
 /ios
 /android
+
+.github/instructions/*.md
+.github/prompts/*.md
+.github/*.md
