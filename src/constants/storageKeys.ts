@@ -1,0 +1,16 @@
+export const STORAGE_KEYS = {
+    ONBOARDING_COMPLETED: 'onboarding_completed',
+    ONBOARDING_DRAFT: 'onboarding_draft',
+    ONBOARDING_PROFILE: 'onboarding_profile',
+    LOCAL_DB_MIGRATION_V1_DONE: 'local_db_migration_v1_done',
+    MASCOT_EVENTS_LOG: 'mascot_events_log',
+    SYNC_CURSOR_EXPENSES: 'sync_cursor_expenses',
+    SYNC_CURSOR_CHORES: 'sync_cursor_chores',
+    SYNC_CURSOR_SHOPPING_ITEMS: 'sync_cursor_shopping_items',
+    SYNC_CURSOR_TODOS: 'sync_cursor_todos',
+    EXPENSES_DATA: 'expenses_data',
+    CHORES_DATA: 'chores_data',
+    SHOPPING_DATA: 'shopping_data',
+    TODOS_DATA: 'todos_data',
+    NOTIFICATION_COOLDOWN_PREFIX: 'notification_cooldown_',
+} as const;
